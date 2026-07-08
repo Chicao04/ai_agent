@@ -1,0 +1,56 @@
+[
+  {
+    "id": "example_001",
+    "category": "math",
+    "query": "Tính (15 * 8) + (240 / 4) - 50",
+    "expected_tools": ["calculator"],
+    "expected_answer_contains": ["130"],
+    "description": "Phép tính kết hợp nhân, chia, cộng, trừ"
+  },
+  {
+    "id": "example_002",
+    "category": "weather",
+    "query": "Thời tiết Hà Nội hôm nay thế nào?",
+    "expected_tools": ["weather"],
+    "expected_answer_contains": ["Hà Nội", "°C"],
+    "description": "Query thời tiết thành phố Việt Nam"
+  },
+  {
+    "id": "example_003",
+    "category": "search",
+    "query": "AI Agent là gì? Giải thích đơn giản.",
+    "expected_tools": ["search"],
+    "expected_answer_contains": ["agent", "AI"],
+    "description": "Query tìm kiếm thông tin về AI"
+  },
+  {
+    "id": "example_004",
+    "category": "multi_step",
+    "query": "Tìm giá Bitcoin hôm nay và tính xem 0.5 BTC đáng bao nhiêu USD",
+    "expected_tools": ["search", "calculator"],
+    "description": "Query đa bước: tìm kiếm + tính toán"
+  },
+  {
+    "id": "example_005",
+    "category": "file",
+    "query": "Lưu danh sách 5 thành phố lớn nhất Việt Nam vào file cities.txt",
+    "expected_tools": ["file_manager"],
+    "expected_answer_contains": ["cities.txt"],
+    "description": "Query ghi file với danh sách thành phố"
+  },
+  {
+    "id": "example_006",
+    "category": "simple",
+    "query": "Bình phương của 15 là bao nhiêu?",
+    "expected_tools": ["calculator"],
+    "expected_answer_contains": ["225"],
+    "description": "Phép tính đơn giản"
+  },
+  {
+    "id": "example_007",
+    "category": "reasoning",
+    "query": "Nếu tôi đầu tư 10 triệu đồng với lãi suất 8%/năm, sau 5 năm tôi có bao nhiêu?",
+    "expected_tools": ["calculator"],
+    "description": "Tính toán lãi kép"
+  }
+]

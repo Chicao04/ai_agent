@@ -1,0 +1,3 @@
+# Logs directory - AI Agent Project
+# File này giữ thư mục logs trong Git (thư mục rỗng không được track)
+# Các file .log thực sự bị bỏ qua bởi .gitignore
